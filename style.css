@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+.resume {
+    width: 700px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+h2 {
+    color: darkblue;
+    border-bottom: 2px solid darkblue;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+}
+
+li {
+    margin: 8px;
+}
+
+a {
+    color: blue;
+}
