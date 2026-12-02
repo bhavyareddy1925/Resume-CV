@@ -6,8 +6,8 @@ This project is a personal Resume/CV website created using HTML and CSS. It show
 
 Technologies Used
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 
 Features
 
@@ -30,7 +30,6 @@ How to Run
 Author
 
 Bhavya Reddy
-
 Computer Science and Engineering Student
 
 Certifications
